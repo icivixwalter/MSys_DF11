@@ -5,3 +5,4 @@ BACKUP_*/
 # database Access: solo sul PC, mai su GitHub (regola 2.1.28 di RUST_PROJECT)
 *.mdb
 *.accdb
+*.accde
